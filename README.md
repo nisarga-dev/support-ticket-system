@@ -16,3 +16,7 @@ Full-stack Support Ticket Management System built with Node.js, Express.js, Mong
 ## Local Setup
 1. Backend: cd backend -> npm install -> configure .env -> npm run dev
 2. Frontend: cd frontend -> npm install -> npm run dev -> open http://localhost:5173
+
+## Live Deployment
+- **Frontend Application (Vercel):** https://support-ticket-system-plum.vercel.app
+- **Backend API (Render):** https://support-ticket-api-vhnm.onrender.com/api
